@@ -2,9 +2,9 @@ import sys
 
 def checkReturn(days):
     if days <= 7:
-        return "Product is eligible to return"
+        return "product is eligible to return"
     else:
-        return "Product is not eligible to return"
+        return "product is not eligible to return"
 
 if __name__ == "__main__":
     name = sys.argv[1]
